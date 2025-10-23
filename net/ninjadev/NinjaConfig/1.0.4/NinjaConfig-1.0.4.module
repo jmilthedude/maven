@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.ninjadev",
+    "module": "NinjaConfig",
+    "version": "1.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "NinjaConfig-1.0.4.jar",
+          "url": "NinjaConfig-1.0.4.jar",
+          "size": 17824,
+          "sha512": "04a2e92f5c1a886bc079bb690004302c2477841c8eea82894d0308b62159196a5af05c668f2269873863bac62a5a7d71aa6c37dcd99b6da1a1eafcac0609184a",
+          "sha256": "9f318db15c265a3979748a78e92f439160408ee022f52583a15ce08101e9f572",
+          "sha1": "ed8feac346d58c739522599359a2625b7c7f1f18",
+          "md5": "1a1ff9dab86e06e0dd9bb0bdaca8b2ca"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.15.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "NinjaConfig-1.0.4.jar",
+          "url": "NinjaConfig-1.0.4.jar",
+          "size": 17824,
+          "sha512": "04a2e92f5c1a886bc079bb690004302c2477841c8eea82894d0308b62159196a5af05c668f2269873863bac62a5a7d71aa6c37dcd99b6da1a1eafcac0609184a",
+          "sha256": "9f318db15c265a3979748a78e92f439160408ee022f52583a15ce08101e9f572",
+          "sha1": "ed8feac346d58c739522599359a2625b7c7f1f18",
+          "md5": "1a1ff9dab86e06e0dd9bb0bdaca8b2ca"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "NinjaConfig-1.0.4-sources.jar",
+          "url": "NinjaConfig-1.0.4-sources.jar",
+          "size": 11462,
+          "sha512": "f63a2fde4b0ef0765bad74d31671a47b5453e2b6444b554b7f725d0b4fc1f40c23fa0d09706871a64ec841a57fcba1137dc7551e1f911cdeb43c01918771d7e4",
+          "sha256": "7299c121e9f86971688d72df067d083ab36aff2ee7265b4e35e1ff04c81511ac",
+          "sha1": "9ef858ee68997089a209f643c698962f7bf8c347",
+          "md5": "a044cf764f57dc5eb618decbcc316881"
+        }
+      ]
+    }
+  ]
+}
